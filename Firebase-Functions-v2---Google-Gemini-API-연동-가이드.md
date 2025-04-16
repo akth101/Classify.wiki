@@ -1,5 +1,3 @@
-# Firebase Functions v2 + Google Gemini API 연동 가이드
-
 이 문서는 Firebase Functions v2에서 Google Gemini API를 사용하는 방법에 대한 안내입니다.
 
 ## 초기 설정
