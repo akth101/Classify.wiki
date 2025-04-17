@@ -1,4 +1,4 @@
-이 문서는 Firebase Functions v2에서 Google Gemini API를 사용하는 방법에 대한 안내입니다.
+이 문서는 Google Gemini API를 사용한 Firebase Functions v2를 배포하는 방법에 대한 안내입니다.
 
 ## 초기 설정
 
