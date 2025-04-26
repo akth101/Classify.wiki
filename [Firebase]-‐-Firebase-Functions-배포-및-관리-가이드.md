@@ -1,11 +1,13 @@
 ## 목차
 - [함수 배포하기](##함수-배포하기)
-- [[함수 삭제하기](https://claude.ai/chat/cb4b5a79-2de7-40e6-8e73-aa032f16b3a4#%ED%95%A8%EC%88%98-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)](#함수-삭제하기)
-- [[함수의 이름, 지역 또는 트리거 수정하기](https://claude.ai/chat/cb4b5a79-2de7-40e6-8e73-aa032f16b3a4#%ED%95%A8%EC%88%98%EC%9D%98-%EC%9D%B4%EB%A6%84-%EC%A7%80%EC%97%AD-%EB%98%90%EB%8A%94-%ED%8A%B8%EB%A6%AC%EA%B1%B0-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)](#함수의-이름-지역-또는-트리거-수정하기)
-  - [[함수 이름 바꾸기](https://claude.ai/chat/cb4b5a79-2de7-40e6-8e73-aa032f16b3a4#%ED%95%A8%EC%88%98-%EC%9D%B4%EB%A6%84-%EB%B0%94%EA%BE%B8%EA%B8%B0)](#함수-이름-바꾸기)
-  - [[함수의 지역 또는 지역 변경하기](https://claude.ai/chat/cb4b5a79-2de7-40e6-8e73-aa032f16b3a4#%ED%95%A8%EC%88%98%EC%9D%98-%EC%A7%80%EC%97%AD-%EB%98%90%EB%8A%94-%EC%A7%80%EC%97%AD-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0)](#함수의-지역-또는-지역-변경하기)
+- [함수 삭제하기](#함수-삭제하기)
+- [함수의 이름, 지역 또는 트리거 수정하기](#함수의-이름-지역-또는-트리거-수정하기)
+  - [함수 이름 바꾸기](#함수-이름-바꾸기)
+  - [함수의 지역 변경하기](#함수의-지역-변경하기)
 
-Firebase CLI 명령어나 함수 소스 코드에서 런타임 옵션을 설정하여 함수를 배포, 삭제 및 수정할 수 있습니다.
+Firebase CLI 명령어나 함수 소스 코드에서 런타임 옵션을 설정하여 함수를 배포, 삭제 및 수정할 수 있습니다.  
+이 문서는 아래의 공식문서를 바탕으로 작성되었으며 자세한 내용은 링크 참조 바랍니다.  
+https://firebase.google.com/docs/functions/manage-functions?gen=2nd#node.js  
 
 ## 함수 배포하기
 
@@ -96,7 +98,7 @@ firebase deploy --only functions:webhookNew
 firebase functions:delete webhook
 ```
 
-### 함수의 지역 또는 지역 변경하기
+### 함수의 지역 변경하기
 
 프로덕션 트래픽을 처리하는 함수의 지정된 지역을 변경하는 경우, 다음 단계를 순서대로 수행하여 이벤트 손실을 방지할 수 있습니다:
 
